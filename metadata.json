@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Familia",
+  "description": "Smart parenting and family safety application to protect and monitor your child\u0027s phone activity, location, and app boundaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
